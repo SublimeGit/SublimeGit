@@ -1,0 +1,13 @@
+SublimeGit 1.0.38
+====================
+
+Features
+----------
+  - Show unmerged files
+  - add checkout ours/theirs shortcut
+  - add merge abort command
+
+
+Fixes:
+----------
+  - Support Python 3.7+
