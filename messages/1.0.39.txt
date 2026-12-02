@@ -1,0 +1,6 @@
+SublimeGit 1.0.39
+====================
+
+Fixes:
+----------
+  - Sublime Git stash works again (broken in 1.0.38)
