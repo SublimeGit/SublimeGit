@@ -60,7 +60,7 @@ class GitStashCommand(WindowCommand, GitCmd, GitStatusHelper):
         self.git_exit_code(['update-index', '--refresh'], cwd=repo)
 
         # get files status
-        untracked_files, unstaged_files, _ = self.get_files_status(repo)
+        untracked_files, unstaged_files, *_ = self.get_files_status(repo)
 
         # check for if there's something to stash
         if not unstaged_files:
